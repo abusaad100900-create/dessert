@@ -1,0 +1,12 @@
+body {
+    background-color: black;
+}
+
+.order_waffle {
+    margin-left: 30px;
+    margin-top: 7px;
+}
+#confirmationMessage{
+    color: green;
+    background-color: red;
+}
